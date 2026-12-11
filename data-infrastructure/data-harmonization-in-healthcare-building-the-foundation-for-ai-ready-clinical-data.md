@@ -82,7 +82,7 @@ No single standard covers everything. Several other terminologies and protocols 
 
 ### How They All Work Together
 
-Picture a typical clinical workflow: a doctor records a diagnosis in an EHR using a **SNOMED CT** code which is then mapped to **ICD-10 **for billing purposes. The EHR sends that information to a specialist's office via a **FHIR** API. The associated lab results are coded in **LOINC**, the prescribed medication in **RxNorm**, and the chest X-ray is stored in **DICOM** format. Later, a researcher pulls all of this into an **OMOP** data warehouse to run a retrospective study across 50 hospitals.
+Picture a typical clinical workflow: a doctor records a diagnosis in an EHR using a **SNOMED CT** code which is then mapped to **ICD-10** for billing purposes. The EHR sends that information to a specialist's office via a **FHIR** API. The associated lab results are coded in **LOINC**, the prescribed medication in **RxNorm**, and the chest X-ray is stored in **DICOM** format. Later, a researcher pulls all of this into an **OMOP** data warehouse to run a retrospective study across 50 hospitals.
 
 Each standard has its lane. The art of data harmonization is getting them to work in concert.
 
@@ -120,7 +120,7 @@ When a hospital lab system finishes processing a blood sample, it doesn't produc
 
 > OBX|1|NM|2345-7^Glucose^LN||126|mg/dL|70-100|H|||F
 
- This is a positional format, meaning every piece of information sits in a specific slot separated by pipe characters. To a human reading it cold, it's barely intelligible. But buried in that string is everything we need: the test code (2345-7), the test name (Glucose), the code system (LN for LOINC), the result value (126), the unit (mg/dL), the normal range (70-100), a flag indicating the result is high (H), and a status saying the result is final (F).
+This is a positional format, meaning every piece of information sits in a specific slot separated by pipe characters. To a human reading it cold, it's barely intelligible. But buried in that string is everything we need: the test code (2345-7), the test name (Glucose), the code system (LN for LOINC), the result value (126), the unit (mg/dL), the normal range (70-100), a flag indicating the result is high (H), and a status saying the result is final (F).
 
 The problem? This format is rigid, fragile, and carries almost no self-describing context. The field positions are defined by the HL7 v2 specification, not discoverable from the message itself. If you're a system that didn't already know the HL7 v2 segment layout by heart, you'd have no idea what field 5 or field 6 means. There's no label that says "this is the value" or "this is the unit." It's structure without semantics.
 
@@ -133,6 +133,47 @@ This is where a **terminology service** steps in. It takes whatever code the sou
 ### Step 3: Transformation - From Pipes to Self-Describing Data
 
 Now comes the transformation into FHIR. That cryptic pipe-delimited string becomes a structured JSON resource that carries its meaning with it:
+
+```
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "category": [{
+    "coding": [{
+      "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+      "code": "laboratory",
+      "display": "Laboratory"
+    }]
+  }],
+  "code": {
+    "coding": [{
+      "system": "http://loinc.org",
+      "code": "2345-7",
+      "display": "Glucose [Mass/volume] in Serum or Plasma"
+    }]
+  },
+  "subject": {
+    "reference": "Patient/12345"
+  },
+  "valueQuantity": {
+    "value": 126,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  },
+  "referenceRange": [{
+    "low": { "value": 70, "unit": "mg/dL" },
+    "high": { "value": 100, "unit": "mg/dL" }
+  }],
+  "interpretation": [{
+    "coding": [{
+      "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+      "code": "H",
+      "display": "High"
+    }]
+  }]
+} 
+```
 
 Look at what's happened. Every piece of information that was hiding in a positional slot now has a name, a context, and a source. The code isn't just 2345-7, it comes with the system it belongs to (http://loinc.org) and a human-readable description. The value isn't just 126 floating in field 5, it's explicitly labeled as a quantity with a unit and a standardized unit code. The "H" flag isn't just a letter, it's linked to a formal interpretation code system that defines what "High" means.
 
@@ -164,7 +205,7 @@ Harmonizing the format and coding of clinical data is necessary, but it's not su
 
 **Data quality and completeness** must be tracked explicitly. A harmonized record that is missing half its lab results or carries stale medication data can lead an AI agent to confident but wrong conclusions. Quality metadata, flagging completeness, timeliness, and validation status, should travel with the data, not live in a separate report no one reads.
 
-**Consent, segmentation, and disclosure** govern what data can be used, by whom, and for what purpose. Behavioral health records, substance abuse treatment data, and genomic information all carry specific legal restrictions that vary by jurisdiction. A harmonization pipeline that ignores these boundaries may produce technically clean data that is legally unusable. In the United States, the Health Insurance Portability and Accountability Act (**HIPAA) **sets the baseline rules for how Protected Health Information (PHI) must be handled, covering everything from access controls and encryption to breach notification and minimum necessary use. Any harmonization pipeline that touches patient data, and any MCP endpoint or AI agent that consumes it, must operate within HIPAA's Privacy and Security Rules. This isn't a separate work-stream from harmonization; it's the regulatory floor that every architectural decision must respect from day one.
+**Consent, segmentation, and disclosure** govern what data can be used, by whom, and for what purpose. Behavioral health records, substance abuse treatment data, and genomic information all carry specific legal restrictions that vary by jurisdiction. A harmonization pipeline that ignores these boundaries may produce technically clean data that is legally unusable. In the United States, the Health Insurance Portability and Accountability Act (**HIPAA)** sets the baseline rules for how Protected Health Information (PHI) must be handled, covering everything from access controls and encryption to breach notification and minimum necessary use. Any harmonization pipeline that touches patient data, and any MCP endpoint or AI agent that consumes it, must operate within HIPAA's Privacy and Security Rules. This isn't a separate work-stream from harmonization; it's the regulatory floor that every architectural decision must respect from day one.
 
 **Auditability** means maintaining a clear trail of every transformation, access, and inference. When an AI agent recommends a clinical action, the organization needs to trace the chain from source data through harmonization through the agent's reasoning, both for clinical accountability and regulatory compliance.
 

@@ -22,7 +22,6 @@ I have been thinking about Michelin since I walked through the Amazon Health fun
 
 It makes complete sense if you understand what Michelin figured out in 1900.
 
-
 ## Two funnels, one prescription
 
 A few weeks ago I needed an antibiotic cream. In most of Europe, you walk into a pharmacy and buy it. In the United States, it requires a prescription. I found the drug while searching on Amazon, which now has detailed pharmaceutical product pages with clinical information and a button to request a prescription. I clicked the button.
@@ -36,7 +35,6 @@ Somewhere in that chain, a physician-facing AI platform had likely influenced th
 Amazon owns the patient at the moment of health decision intent. OpenEvidence owns the physician at the moment of prescribing intent. Both are monetized by the same pharmaceutical industry. The prescription is the handshake point between them.
 
 That handshake is where a new conflict of interest lives. When physician knowledge and patient access are both funded by pharmaceutical advertising and commerce, accuracy becomes a constraint on growth rather than the product itself. This is not a healthcare strategy. It is a two-sided market built around the most valuable transaction in the $5.3 trillion US healthcare economy.
-
 
 ## The pattern has a name
 
@@ -55,7 +53,6 @@ Amazon's patient-side funnel is harder to replicate because it sits inside the l
 The knowledge, the clinical evidence on OpenEvidence, the health information on Amazon, is not the moat. It is the cost of acquiring the relationship that is the moat. Michelin's restaurant ratings are not the moat either. Any publication could rate restaurants. The moat is 120 years of anonymous inspectors, global editorial authority, and a behavior change that turns trust into tire demand.
 
 The content is the cost. The relationship is the business.
-
 
 ## What this means for the quality of the knowledge
 
@@ -90,7 +87,6 @@ The Michelin condition is the thing worth holding onto here. The blade has to wo
 The question for OpenEvidence and similar platforms is whether that condition holds. If physicians detect commercial shaping of clinical content, they leave. The audience evaporates. The pharma CPM collapses. In that sense, clinical accuracy is structurally incentivized. The platform only works if physicians trust it.
 
 But physicians are not the only ones who need to trust it. And the patient side of this equation is in a different position entirely.
-
 
 ## What pharma SEO looks like when it moves to AI
 
@@ -131,11 +127,3 @@ When Michelin's inspectors write reviews, they are answering to a tire company w
 Those are not the same thing.
 
 And unlike the restaurant, the patient cannot send the food back.
-
----
-
-*The Signal Series — Healthcare Data Infrastructure*
-
----
-
-*Note to self before publishing: the article makes structural and prospective arguments grounded in well-documented historical precedent. No peer-reviewed study has yet demonstrated that OpenEvidence specifically has biased clinical recommendations toward advertised drugs. That finding is absent because independent audits have not been conducted, not because the platform has been cleared. The article should be read as a structural warning, not an accusation of documented harm.*

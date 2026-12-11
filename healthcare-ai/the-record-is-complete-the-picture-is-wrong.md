@@ -17,8 +17,6 @@ The medication is an antibiotic cream, sold over the counter at any European pha
 
 I found it while searching on Amazon, which now has detailed pharmaceutical pages for prescription drugs. I clicked the request button and entered the funnel. Amazon OneCare. Pay per visit at $29, waived with some introductory Prime offer I did not fully understand. The AI questionnaire took five minutes. Two hours later a human provider had reviewed my submission and sent the prescription to my local pharmacy. I chose a pharmacy two blocks from my house. Nobody pushed back.
 
-That part is worth noting. Amazon built a funnel and then did not force me through it. The option to use any pharmacy at any point, including one with no Amazon affiliation, did more for my trust than any other design decision on the page. Restraint, it turns out, is a product feature.
-
 But before the questionnaire started, something else happened. The system surfaced a list of medications and health conditions pulled from my connected health records. Years of encounters across multiple providers, assembled in one place. It was extensive. It asked me to confirm which items were still relevant.
 
 I looked at the list for a while.
