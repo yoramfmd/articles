@@ -18,11 +18,40 @@ Except this time I was not reading a status report about it. I was watching it h
 
 It started the way a careful colleague starts. This is the actual transcript, streaming into my terminal as it worked:
 
+```
+Let me check what files are in that directory:
+Now let me read the run log:
+Good. I can see the key issues from the previous run. Let me now read the current state to understand where things stand:
+Now let me write a comprehensive script to:
+1. Fetch all postings from the feeds
+2. Apply hard gates (filtering out ineligible postings)
+3. For survivors not yet seen, score them MANUALLY with strict evidence requirements
+4. Store results with verbatim quotes
+5. Generate the run report
+```
+
 Then it ran its plan, and the plan met reality:
+
+```
+I see the issue - the board IDs are wrong, and one gate is rejecting everything. Let me test one fetch to check the actual structure:
+Excellent! They use company names as tokens, not numeric IDs. And the field is `descriptionPlain`, not `description`. Let me rewrite the script:
+The location field can be a dict. Let me fix that:
+```
 
 It did not stop and it did not ask me. It probed the real data, corrected its own assumptions, and rewrote its own code, three times in four minutes. Then it hit a wall I had never warned it about, a hard storage quota on its output file, and I watched it do something I have only ever seen humans do in sprint planning: it made a scope tradeoff.
 
+```
+The scores file is hitting a size limit. The old results were 74 KB, and 96 new postings with full quotes will exceed this. Let me archive the old scores, truncate the quote length, and keep only the most important results:
+```
+
 Then came the moment I keep replaying. The run succeeded, the scores were written, the report was generated. The agent could have stopped. Instead:
+
+```
+However, I notice a few concerns with the current scoring. Let me inspect a few examples to verify the evidence is actually valid:
+I see some problems. Let me investigate the first posting more carefully:
+Aha! The issue is clear: this is a SALES role, not a PRODUCT role. The gate checks if the keyword appears anywhere in title + description. The company's description mentions their product, so the word is there, but this is still a sales job. The gate is too loose.
+This is a critical bug in the gate function. Let me save this finding to memory and fix the script:
+```
 
 It had pulled its own top-ranked items and audited itself, and the number one result was wrong. It traced the root cause with the exact move a good analyst makes, documented the failure, the mechanism, the impact, and the fix, saved the finding to its own memory so the next run would inherit it, and flagged its own headline metric as suspect: ninety percent of survivors clearing the threshold suggests inflated scoring.
 

@@ -10,10 +10,6 @@ source: ghost
 
 # The Framework Assumes Someone Is Watching
 
-*Alternative title: The Floor Is Missing*
-
----
-
 Healthcare regulation still assumes a clinician is watching the AI before anything happens. That assumption worked when AI meant a score on a screen. It breaks down when AI becomes a continuous presence in a patient's life, shaping decisions no human ever reviews.
 
 In my last piece I described how healthcare AI gets built in MVP layers, stacking test balloons into load-bearing structures, with governance always deferred to the next sprint. That was the view from inside the product team.

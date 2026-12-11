@@ -29,6 +29,8 @@ The question isn't which digital twin we need.
 
 It's which one comes first, and what happens when they start talking to each other.
 
+---
+
 ### Digital Twins of Patients: The Body as a Predictive System
 
 When I was working on pharmaceutical logistics monitoring, predictive analytics was the killer application. Monitor performance patterns, track quality metrics over time, analyze degradation before it impacts output, and intervene before failure happens.
@@ -62,6 +64,8 @@ A digital twin does the same, but with perfect recall across every patient simul
 Hiroko Dodge at MGH uses digital twins that mimic speech patterns of Alzheimer's patients, detecting subtle changes in language that precede measurable cognitive decline. The twin becomes a baseline: what does "normal" look like for this individual?
 
 MGH investigator Chao-Yi Wu takes this to the population level, creating 100 digital look-alikes of individual patients to compare treatment outcomes. "You can understand whether the change is real or just random noise," Wu explained. These synthetic cohorts enable researchers to test interventions virtually before enrolling a single real patient.
+
+---
 
 ### Digital Twins of Physicians: Expertise as a Replicable Asset
 
@@ -101,6 +105,7 @@ What makes these models viable isn't technology sophistication. It's clarity of 
 - Humans retain judgment, liability, and final authority: complex decisions, ambiguous cases, legal responsibility.
 - Escalation paths are explicit: the AI knows when it doesn't know.
 - Accountability never moves, it concentrates: the physician remains responsible.
+
 This is why the AI twin model is viable today, and why "autonomous AI doctor" narratives keep colliding with reality. Medicine doesn't need AI to replace physicians. It needs AI to make each physician more effective.
 
 ### The Expertise Crisis
@@ -110,6 +115,8 @@ The Association of American Medical Colleges projects a shortage of up to 86,000
 Physician digital twins offer a way to preserve and scale that expertise. A single primary care physician with three AI twins can provide longitudinal care for more patients without working longer hours. A single radiologist with AI pre-screening can interpret more studies with higher accuracy. A single intensivist with AI monitoring can supervise more ICU beds.
 
 The physician's judgment remains essential. The AI ensures it's applied where it matters most.
+
+---
 
 ### AI Twins vs. Autonomous Agents: A Critical Distinction
 
@@ -129,6 +136,8 @@ The AI twins described in this article operate firmly on the supervised side. Th
 
 That's not a technical problem. It's a professional, legal, and ethical one.
 
+---
+
 ### The Convergence
 
 So here's the question we're left with:
@@ -147,9 +156,11 @@ We're building two digital twins. One of your body. One of your doctor's mind.
 
 The question isn't whether they'll work. It's what happens when they no longer need us to translate between them.
 
+---
+
 **Sources:**
 
-- Sadée, C., Testa, S., Barba, T., et al. "Medical digital twins: enabling precision medicine and medical artificial intelligence." *The Lancet Digital Health*, Vol 7, July 2025.
-- Boles, S. "AI, statistics offer new possibilities for personalized medicine: Your digital twin might save your life." *Harvard Gazette*, December 8, 2025.
-- "AI-Enabled Digital Twins: A New Pathway to Improving Health Care Efficiency." *Harvard Business Review Analytic Services*, White Paper sponsored by Johnson & Johnson, 2025.
-- "Your Doctor's Digital Twin." [**Personal.ai**](http://personal.ai/), [**https://www.personal.ai/pi-ai/your-doctors-digital-twin**](https://www.personal.ai/pi-ai/your-doctors-digital-twin)
+1. Sadée, C., Testa, S., Barba, T., et al. "Medical digital twins: enabling precision medicine and medical artificial intelligence." *The Lancet Digital Health*, Vol 7, July 2025.
+2. Boles, S. "AI, statistics offer new possibilities for personalized medicine: Your digital twin might save your life." *Harvard Gazette*, December 8, 2025.
+3. "AI-Enabled Digital Twins: A New Pathway to Improving Health Care Efficiency." *Harvard Business Review Analytic Services*, White Paper sponsored by Johnson & Johnson, 2025.
+4. "Your Doctor's Digital Twin." [**Personal.ai**](http://personal.ai/), [**https://www.personal.ai/pi-ai/your-doctors-digital-twin**](https://www.personal.ai/pi-ai/your-doctors-digital-twin)

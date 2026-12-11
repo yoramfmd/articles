@@ -10,9 +10,7 @@ source: ghost
 
 # Stop Looking for Unicorns
 
-*Why healthcare AI job postings are chasing zebras and missing the horses standing right in front of them*
-
----
+# 
 
 I have been spending a lot of time lately on LinkedIn, writing about healthcare AI and engaging with the people building and deploying it. Alongside the conversations and the articles, I have been scrolling through job postings, as this is a great way to understand where the market is heading. And I keep seeing something that stops me every time.
 
@@ -87,17 +85,3 @@ If you are writing the job posting, here is what the "What You Bring - Must Have
 - High standards: the ability to recognize what great product work actually looks like, and the discipline to refuse anything that does not meet that bar
 
 Stop looking for zebras. Hire the bridge architect.
-
----
-
-*Yoram Friedman, MD, is a physician and senior product leader with 15+ years in enterprise software, currently working on SAP Business Data Cloud. He writes about healthcare AI, product leadership, and the human side of technology at data-decisions-and-clinics.ghost.io.*
-
----
-
-## LinkedIn Hook
-
-Healthcare AI job postings keep asking for 14 years of experience at the intersection of AI and digital health.
-
-ChatGPT launched in 2022.
-
-The math doesn't work. And the skills being listed are the wrong ones anyway.

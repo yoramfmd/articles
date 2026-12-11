@@ -10,7 +10,7 @@ source: ghost
 
 # The Parallel Health System
 
-In my last piece, I described a patient arriving at a consultation with a differential diagnosis her AI had already generated. I want to be more specific about what she might actually be bringing.
+[In my last piece](https://data-decisions-and-clinics.com/patients-are-not-waiting-for-permission/), I described a patient arriving at a consultation with a differential diagnosis her AI had already generated. I want to be more specific about what she might actually be bringing.
 
 Not a Google search. Not a symptom checker. A month of continuous glucose data. A pharmacogenomics report that explains why three medications her previous physician prescribed were likely ineffective given her enzyme profile. A whole-body MRI she booked online, interpreted by an AI-enhanced radiology service, with a radiologist-reviewed report waiting on her phone.
 
@@ -90,7 +90,7 @@ Cost remains the most direct barrier. Cash-pay whole-body MRI services currently
 
 ## The Data Problem Nobody Is Solving
 
-As a product manager who has spent years thinking about how data moves through enterprise systems, I cannot look at this ecosystem without seeing a familiar problem.
+As a product manager who has spent years moving data through enterprise systems, I cannot look at this ecosystem without seeing a familiar problem.
 
 Every tool in the patient's toolkit generates data in its own format, stored in its own system, governed by its own terms. The CGM data lives on Dexcom's platform. The ECG traces are in Apple Health. The genetic report is on a genetics service's servers. The lab results are in Quest's portal. The imaging report is a PDF from the radiology provider. There is no semantic layer connecting them. The AI interpreting any one data stream has no awareness of the others. The patient has done the hard work of acquiring the data. She has not had the benefit of a system designed to make sense of it as a whole.
 
@@ -104,13 +104,10 @@ Z99.AI1    Disposition: Clinical outcome of AI review
   Z99.AI11   AI output reviewed, partially agreed, with modification
   Z99.AI12   AI output reviewed, clinician disagrees and redirects care
   Z99.AI13   AI output challenged, required clinical debiasing
-  Z99.AI14   AI-informed care confirmed, treatment or prescription initiated
+  Z99.AI14   AI-informed care confirmed, prescription initiated
+
 ```
 
 There is a serious version of this joke. Clinical documentation exists to record what influenced a care decision, who made it, and why. If AI is shaping those decisions and the documentation framework has no way to capture it, the gap is not administrative inconvenience. It is a liability problem, an audit problem, and an outcomes research problem. You cannot study what you do not record. You cannot govern what you cannot see.
 
 The central question is not whether a parallel health system exists. It does. The question is who builds the infrastructure that makes it coherent, safe, and usable across tools, jurisdictions, and patient populations, before the fragmentation itself becomes the harm.
-
----
-
-*Sources: "Referral-free and prescription-free medical follow-up services in the United States," research summary, 2025. "Mapping the Ecosystem of Direct-Access Medical Services and Self-Directed Health Technologies for Health AI Optimization," research summary, 2025.*

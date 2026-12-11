@@ -81,7 +81,3 @@ I learned DOS. I learned early HTML. I learned to edit CSS in Vi. I got genuine 
 Prompt engineering is the same test, running right now. Learn it. Go as deep as you can. The skills you build at the higher levels will transfer.
 
 Just know what kind of skill it is.
-
----
-
-*Yoram Friedman, MD is a physician and senior product manager at SAP Business Data Cloud. He holds three Harvard Medical School executive education certificates in healthcare digital transformation and AI.*
