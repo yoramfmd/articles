@@ -5,7 +5,7 @@ published: 2026-12-13
 excerpt: Two of my books disagreed with each other and I had not noticed. A graph did. In May I described a catalog that remembers what I wrote. BookAgent goes further: it reads the news, finds the sentences of mine a new finding touches, and waits for my rulin
 url: https://data-decisions-and-clinics.com/the-library-reads-back-2/
 tags: Writing, Product Management
-source: ghost-api-pull-2026-12-14
+source: ghost-api-pull-2026-12-15
 ---
 
 ---
@@ -40,9 +40,9 @@ The books are compared with each other concept by concept. Where two of them dis
 
 The loop I described in May starts when I choose a topic. It had memory. What it lacked was senses. Nothing told me that a paper published this morning touched a sentence I wrote six months ago.
 
-![](https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/12/image-3.png)
+![](https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/12/image-4.png)
 
-*BookAgent's newsroom: six desks of grouped stories, with one flagged as worth a post. **The newsroom. Several outlets covering the same study become one story, so I read the original once.***
+***The newsroom. Several outlets covering the same study become one story, so I read the original once.***
 
 The newsroom is that sense. Twenty-nine sources that I approved, from product newsletters to medical journals and standards bodies, are read once a day. Collecting them calls no model. The stories are grouped and filed under six desks: product management, health, technology, evals and measurement, standards, vendors. Each story is rated for how close it is to my own work. The rating sets the order on the page. It never hides a story.
 
