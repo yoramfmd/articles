@@ -1,15 +1,12 @@
 ---
-title: "The Quiet Erosion"
+title: The Quiet Erosion
 slug: the-quiet-erosion
-published_at: 2026-05-03T11:56:00.000Z
-custom_excerpt: "AI raises your confidence whether it's right or wrong. Two preprints from MIT and Wharton show it also degrades the skill you need to catch it when it fails. Aviation solved this problem decades ago. Medicine and software haven't.
-"
-tags: [people, healthai]
-feature_image: https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/05/ChatGPT-Image-May-3--2026--07_25_09-AM.png
-source: ghost
+published: 2026-05-03
+excerpt: AI raises your confidence whether it's right or wrong. Two preprints from MIT and Wharton show it also degrades the skill you need to catch it when it fails. Aviation solved this problem decades ago. Medicine and software haven't.
+url: https://data-decisions-and-clinics.com/the-quiet-erosion/
+tags: people, Healthcare AI
+source: ghost-api-pull-2026-12-16
 ---
-
-# The Quiet Erosion
 
 I have a specific fear I did not have ten years ago. It is not a big fear, but it is precise and repeatable. It happens when I am standing at a whiteboard in front of a room, marker in hand, and I need to write a word I use every day in every email and every document I produce. For a fraction of a second, I am not sure how to spell it.
 
@@ -83,13 +80,13 @@ Most people using AI daily are not doing that. I am not always doing that. The w
 
 ## Sources
 
-1. Maguire EA, Gadian DG, Johnsrude IS, et al. Navigation-related structural change in the hippocampi of taxi drivers. *PNAS.* 2000;97(8):4398–4403. https://doi.org/10.1073/pnas.070039597
-2. Maguire EA, Woollett K, Spiers HJ. London taxi drivers and bus drivers: a structural MRI and neuropsychological analysis. *Hippocampus.* 2006;16(12):1091–1101. https://doi.org/10.1002/hipo.20233
-3. Woollett K, Maguire EA. Acquiring "the Knowledge" of London's layout drives structural brain changes. *Current Biology.* 2011;21(24):2109–2114. https://doi.org/10.1016/j.cub.2011.11.018
-4. Dahmani L, Bohbot VD. Habitual use of GPS negatively impacts spatial memory during self-guided navigation. *Scientific Reports.* 2020;10:6310. https://doi.org/10.1038/s41598-020-62877-0
-5. Javadi AH, Emo B, Howard LR, et al. Hippocampal and prefrontal processing of network topology to simulate the future. *Nature Communications.* 2017;8:14652. https://doi.org/10.1038/ncomms14652
-6. Kosmyna N, Hauptmann A, Olwal A, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing. arXiv preprint 2506.08872. 2025. https://arxiv.org/abs/2506.08872
-7. Shaw SD, Nave G. Thinking — fast, slow, and artificial: how AI is reshaping human reasoning and the rise of cognitive surrender. SSRN preprint 6097646. Wharton Behavioral Lab, 2026. https://ssrn.com/abstract=6097646
+1. Maguire EA, Gadian DG, Johnsrude IS, et al. Navigation-related structural change in the hippocampi of taxi drivers. *PNAS.* 2000;97(8):4398–4403. [https://doi.org/10.1073/pnas.070039597](https://doi.org/10.1073/pnas.070039597)
+2. Maguire EA, Woollett K, Spiers HJ. London taxi drivers and bus drivers: a structural MRI and neuropsychological analysis. *Hippocampus.* 2006;16(12):1091–1101. [https://doi.org/10.1002/hipo.20233](https://doi.org/10.1002/hipo.20233)
+3. Woollett K, Maguire EA. Acquiring "the Knowledge" of London's layout drives structural brain changes. *Current Biology.* 2011;21(24):2109–2114. [https://doi.org/10.1016/j.cub.2011.11.018](https://doi.org/10.1016/j.cub.2011.11.018)
+4. Dahmani L, Bohbot VD. Habitual use of GPS negatively impacts spatial memory during self-guided navigation. *Scientific Reports.* 2020;10:6310. [https://doi.org/10.1038/s41598-020-62877-0](https://doi.org/10.1038/s41598-020-62877-0)
+5. Javadi AH, Emo B, Howard LR, et al. Hippocampal and prefrontal processing of network topology to simulate the future. *Nature Communications.* 2017;8:14652. [https://doi.org/10.1038/ncomms14652](https://doi.org/10.1038/ncomms14652)
+6. Kosmyna N, Hauptmann A, Olwal A, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing. arXiv preprint 2506.08872. 2025. [https://arxiv.org/abs/2506.08872](https://arxiv.org/abs/2506.08872)
+7. Shaw SD, Nave G. Thinking — fast, slow, and artificial: how AI is reshaping human reasoning and the rise of cognitive surrender. SSRN preprint 6097646. Wharton Behavioral Lab, 2026. [https://ssrn.com/abstract=6097646](https://ssrn.com/abstract=6097646)
 8. EASA. Safety Issue Report: skills and knowledge degradation due to lack of recent practice. European Union Aviation Safety Agency, 2021.
-9. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy. *Lancet Gastroenterology and Hepatology.* 2025. https://doi.org/10.1016/S2468-1253(25)00156-9
-10. Bellahsen-Harrar Y, et al. Exploring the risks of over-reliance on AI in diagnostic pathology. *PLOS ONE.* 2025. https://doi.org/10.1371/journal.pone.0323270
+9. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy. *Lancet Gastroenterology and Hepatology.* 2025. [https://doi.org/10.1016/S2468-1253(25)00156-9](https://doi.org/10.1016/S2468-1253(25)00156-9)
+10. Bellahsen-Harrar Y, et al. Exploring the risks of over-reliance on AI in diagnostic pathology. *PLOS ONE.* 2025. [https://doi.org/10.1371/journal.pone.0323270](https://doi.org/10.1371/journal.pone.0323270)
