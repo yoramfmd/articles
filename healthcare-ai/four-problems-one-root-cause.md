@@ -1,14 +1,12 @@
 ---
-title: "Four Problems. One Root Cause."
+title: Four Problems. One Root Cause.
 slug: four-problems-one-root-cause
-published_at: 2026-03-27T11:08:47.000Z
-custom_excerpt: "New peer-reviewed research named 4 critical challenges blocking healthcare AI deployment. The research got the problems right. But three of those four share one root cause nobody is building toward. One doesn't. Here's the response from the real world."
-tags: [healthai]
-feature_image: https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/03/Gemini_Generated_Image_dw8dtydw8dtydw8d.png
-source: ghost
+published: 2026-03-27
+excerpt: New peer-reviewed research named 4 critical challenges blocking healthcare AI deployment. The research got the problems right. But three of those four share one root cause nobody is building toward. One doesn't. Here's the response from the real world.
+url: https://data-decisions-and-clinics.com/four-problems-one-root-cause/
+tags: Healthcare AI
+source: ghost-api-pull-2026-12-16
 ---
-
-# Four Problems. One Root Cause.
 
 There are two conversations happening about healthcare AI that have not yet found each other.
 
@@ -96,4 +94,8 @@ A governance committee cannot govern what it cannot trace. An evaluation framewo
 
 ---
 
-*This piece draws on Zhao L et al., "AI agent in healthcare: applications, evaluations, and future directions," npj Artificial Intelligence, 2026;2:31. For a deeper treatment of the governance spectrum, see "Governance: The Word Everyone Uses and Nobody Agrees On." For the clinical case against governance theater and why architecture is the only answer that holds up in court, see "Why Healthcare AI Governance Isn't What You Think It Is."*
+*This piece draws on Zhao L et al., "AI agent in healthcare: applications, evaluations, and future directions," npj Artificial Intelligence, 2026;2:31.   
+  
+For a deeper treatment of the governance spectrum, see* [*"Governance: The Word Everyone Uses and Nobody Agrees On."* ](https://data-decisions-and-clinics.com/governance-the-word-nobody-agrees-on/)  
+  
+*For the clinical case against governance theater and why architecture is the only answer that holds up in court, see* [*"Why Healthcare AI Governance Isn't What You Think It Is."*](https://data-decisions-and-clinics.com/why-healthcare-ai-governance-isnt-what-you-think-it-is/)
