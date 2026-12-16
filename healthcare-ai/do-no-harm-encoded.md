@@ -3,9 +3,14 @@ title: Do No Harm, Encoded
 slug: do-no-harm-encoded
 published: 2026-02-26
 excerpt: Asimov gave robots three non-negotiable laws. Medicine gives physicians an oath. Healthcare AI has governance, but no runtime constitution. Until safety principles are enforced at the moment of output, not just in policy documents, we are deploying systems without the equivalent of “do no harm.”
+url: https://data-decisions-and-clinics.com/do-no-harm-encoded/
+tags: Healthcare AI
+source: ghost-api-pull-2026-12-16
 ---
 
 ### Why Healthcare Needs an AI Constitution
+
+---
 
 **In 1942, Isaac Asimov wrote three laws.**
 
@@ -19,6 +24,10 @@ Asimov also understood the limits of his own framework. He spent decades writing
 
 We are deploying AI into clinical settings at scale. We have not built the equivalent of Asimov's three laws for healthcare. The consequences of that gap are already visible.
 
+![](https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/02/data-src-image-d040cd0a-6fff-4707-8820-110e88ddbe67.png)
+
+---
+
 ### The Oath We Took and the One We Didn't
 
 Before I was allowed near a patient, I took an oath.
@@ -31,6 +40,8 @@ Now consider the AI systems being deployed into those same decisions. They did n
 
 We have a two-tier system. Human clinicians carry an ethical invariant into every decision. The AI systems working alongside them do not. That asymmetry should bother us more than it does.
 
+---
+
 ### What We Have and Why It Is Not Enough
 
 Healthcare has ethics. Healthcare AI has governance. They are not the same thing.
@@ -42,6 +53,8 @@ But they share a structural limitation. They are design-time and deployment-time
 They do not sit between the model's reasoning and its output and ask, right now, before this reaches a patient: does this recommendation violate a non-negotiable principle?
 
 The gap is not ethical thinking. The gap is enforcement at the moment it counts. A physician who is rushed, under pressure, or having a bad day still carries the oath. It does not switch off. An AI system operating under the same conditions has only the guardrails set during development, which may or may not be calibrated for the specific clinical situation it is now facing.
+
+---
 
 ### Constitution Is a Concept, Not a Document
 
@@ -63,6 +76,8 @@ Most current frameworks have layer one. Almost none have layer two in a form tha
 
 One further complication worth naming: a constitution for mental health AI does not look identical to a constitution for oncology AI or emergency triage. The ethical core is shared. The constraint layer is not. Mental health AI serving patients in crisis requires an escalation bias that would be paralyzing for a dermatology classifier. A healthcare AI constitution is not one document. It is a framework for building domain-specific constitutions, each with the same ethical principles and tailored runtime constraints.
 
+![](https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/02/data-src-image-2ef0857d-473a-4299-b6a5-850573d8ae18.png)
+
 ### The Closest Thing That Exists
 
 The closest existing implementation was not built for healthcare.
@@ -73,6 +88,8 @@ The rules being enforced are not universal. Asking how to build a nuclear weapon
 
 Anthropic released its constitution under a Creative Commons CC0 license, meaning anyone can build on it freely. The mechanism exists. The healthcare-specific version does not.
 
+---
+
 ### What a Constitution Would Have Caught
 
 A study published in Nature Medicine in February 2026 tested ChatGPT Health against 60 structured clinical scenarios across 21 specialties. The system under-triaged 52% of genuine medical emergencies. In one case involving early signs of respiratory failure, the model identified the danger in its own explanation and still advised the patient to wait. In suicide risk scenarios, crisis alerts fired more reliably when patients described no specific method than when they described exactly how they intended to harm themselves.
@@ -82,6 +99,8 @@ These are not knowledge failures. In the respiratory case, the model knew. It ar
 The suicide result is a direct analogue to Asimov's first law. A simple enforced rule, specific method disclosure triggers mandatory escalation regardless of other factors, would encode the constraint clinically: the system may not, through inaction, allow a human being to come to harm.
 
 The model had the information it needed. Nothing was architecturally required to act on it.
+
+---
 
 ### The Challenge
 
@@ -96,6 +115,8 @@ The organizations with the legitimacy to close that gap know who they are. The A
 Every physician who graduated from medical school took an oath before they were allowed near a patient. We did not consider that optional, or too abstract to operationalize. We considered it the minimum requirement for someone with the power to cause harm.
 
 Healthcare AI has that power. It does not yet have the equivalent requirement.
+
+---
 
 That is the work ahead: not writing a perfect constitution, but building a framework rigorous enough to catch the cases that matter most, humble enough to acknowledge what it does not know, and honest enough to escalate rather than guess when a patient's life is on the line.
 
