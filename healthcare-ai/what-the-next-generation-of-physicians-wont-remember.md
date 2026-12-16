@@ -1,11 +1,11 @@
 ---
 title: What the Next Generation of Physicians Won't Remember
 slug: what-the-next-generation-of-physicians-wont-remember
-published: 2026-04-07
+published: 2026-04-06
 excerpt: I don't remember much from school. My memory starts the day I entered clinical training. Medicine is learned by burning encounters into memory. AI is very good at removing that weight. The weight was the learning.
 url: https://data-decisions-and-clinics.com/what-the-next-generation-of-physicians-wont-remember/
 tags: Healthcare AI
-source: ghost-api-pull-2026-08-04
+source: ghost-api-pull-2026-12-16
 ---
 
 I do not have many vivid memories from school. High school left little impression. What I remember clearly, with the kind of detail that does not fade, starts the day I entered clinical training.
@@ -34,7 +34,7 @@ You cannot learn from mistakes you are no longer making.
 
 ## The Evidence We Have
 
-The ACCEPT trial, published in 2024, studied AI-assisted colonoscopy at a teaching hospital in China. AI guidance improved adenoma detection rates during the intervention period. Then the AI was withdrawn. Detection rates among trainees who had practiced with AI assistance dropped below their pre-intervention baseline. From 28.4% to 22.4%. The trainees who trained with AI had built less robust independent detection skill than those who had trained without it.
+A study published in 2025 looked at four endoscopy centers in Poland that were taking part in the ACCEPT trial. It compared colonoscopies done without AI before and after the centers introduced it. The adenoma detection rate fell from 28.4% to 22.4%. These were experienced endoscopists, not trainees.
 
 This is one study. It should not be over-generalized. But it is the clearest data point we have for a phenomenon that is almost certainly not limited to endoscopy. It describes what happens when cognitive work is outsourced during skill formation. One plausible explanation is that the AI was handling part of the pattern recognition the trainee's brain needed to develop independently. When the AI left, the capability had not been built.
 
