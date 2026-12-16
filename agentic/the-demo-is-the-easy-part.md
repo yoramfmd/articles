@@ -5,7 +5,7 @@ published: 2026-12-14
 excerpt: I can type one sentence and have a working demo by Sunday. It takes three AI agents just to do that well. A demo is not an enterprise product, and one line of intent is not a specification. The product manager's job did not shrink. Here is the work that was added.
 url: https://data-decisions-and-clinics.com/the-demo-is-the-easy-part/
 tags: Agentic AI, Product Management
-source: ghost-api-pull-2026-12-15
+source: ghost-api-pull-2026-12-16
 ---
 
 ---
@@ -54,7 +54,7 @@ So the hours that AI gives back are not a saving. They are a budget, and this co
 
 ## Where my tools fit
 
-In medicine the rule is [see one, do one, teach one](https://claude.ai/cowork/LINK-TO-SEE-ONE-ARTICLE). The lifecycle is what I teach. To teach it I have to do it, and doing it by hand is slow. So I built tools to make my own process more efficient.
+In medicine the rule is [see one, do one, teach one](https://data-decisions-and-clinics.com/see-one-do-one-teach-one/). The lifecycle is what I teach. To teach it I have to do it, and doing it by hand is slow. So I built tools to make my own process more efficient.
 
 ![](https://storage.ghost.io/c/e6/05/e605b234-3cc8-4fe4-97bb-2bb55b18b8fb/content/images/2026/12/image-6.png)
 
